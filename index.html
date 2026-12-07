@@ -30,7 +30,7 @@
     }
 
     body {
-      padding-bottom: 130px;
+      padding-bottom: 190px;
     }
 
     h2,
@@ -114,6 +114,29 @@
 
     .link {
       cursor: pointer;
+    }
+
+    .coffeeButton {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin: 0 auto 14px;
+      background: #fff8f1;
+      color: #6f4e37;
+      border: 1px solid #e4d0be;
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-size: 0.92rem;
+      cursor: pointer;
+    }
+
+    .coffeeButton:hover {
+      background: #fff1e4;
+    }
+
+    .coffeeButton:active {
+      background: #f6e6d6;
     }
     .installButton {
     box-shadow: 0px 10px 14px -7px #3e7327;
@@ -318,6 +341,10 @@
   </div>
 
   <footer>
+    <button type="button" class="coffeeButton" onclick="window.location.href = 'intent://mplayer/send_money_redirector?user_id=419452224&amp;entry_point=moneyin_account_data_mla#Intent;scheme=mercadopago;package=com.mercadopago.wallet;end'">
+      <i class="fas fa-coffee" aria-hidden="true"></i>
+      comprame un cafecito
+    </button>
     <p>Creado por&nbsp;<a class="link" href="https://github.com/ppicapietra">@ppicapietra</a></p>
     <p id="appVersion"></p>
     <a class="installButton" id="installButton">Instalar app</a>
